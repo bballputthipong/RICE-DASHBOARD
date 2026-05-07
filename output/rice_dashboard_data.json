@@ -1,0 +1,2426 @@
+{
+  "meta": {
+    "sourceFiles": [
+      "/Users/ed/Downloads/TradeData (1).json",
+      "/Users/ed/Downloads/TradeData (2).json",
+      "/Users/ed/Downloads/TradeData (3).json",
+      "/Users/ed/Downloads/TradeData (4).json",
+      "/Users/ed/Downloads/TradeData (5).json"
+    ],
+    "supplementalFiles": [
+      "/Users/ed/Documents/New project 8/data/worldbank_rice_prices.json",
+      "/Users/ed/Documents/New project 8/data/worldbank_exchange_rates.json"
+    ],
+    "rows": 268924,
+    "years": [
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "latestComparableYear": 2023,
+    "latestTradeYear": 2024,
+    "notes": [
+      "Values use primaryValue in current USD from the input JSON.",
+      "Weight uses netWgt where available, otherwise kg quantity/alternate kg quantity.",
+      "The new TradeData files cover 2013-2024; 2024 is used in country trend charts where present.",
+      "Global share and competitor cross-sections use 2023 because Viet Nam total export-to-World is missing for 2024 in the provided files.",
+      "Benchmark rice prices and exchange rates are supplemental World Bank data, not from TradeData."
+    ],
+    "webSources": [
+      {
+        "name": "World Bank Commodity Price Data (Pink Sheet)",
+        "url": "https://thedocs.worldbank.org/en/doc/5d903e848db1d1b83e0ec8f744e55570-0350012021/related/CMO-Historical-Data-Monthly.xlsx"
+      },
+      {
+        "name": "World Bank WDI official exchange rate PA.NUS.FCRF",
+        "url": "https://data.worldbank.org/indicator/PA.NUS.FCRF"
+      },
+      {
+        "name": "FAO Rice Price Update metadata",
+        "url": "https://www.fao.org/markets-and-trade/commodities/rice/fao-rice-price-update/metadata/en"
+      },
+      {
+        "name": "USDA FAS India non-basmati white rice export ban report",
+        "url": "https://www.fas.usda.gov/data/india-india-bans-export-non-basmati-white-rice"
+      },
+      {
+        "name": "Global Trade Alert India rice export restriction timeline",
+        "url": "https://globaltradealert.org/state-act/76513"
+      }
+    ]
+  },
+  "colors": {
+    "100610": "#9edee8",
+    "100620": "#3f9bb0",
+    "100630": "#071c2b",
+    "100640": "#2857f5",
+    "India": "#071c2b",
+    "Thailand": "#2857f5",
+    "Viet Nam": "#16a6df",
+    "Pakistan": "#3f9bb0",
+    "USA": "#bdbdbd",
+    "Myanmar": "#255d6a",
+    "Cambodia": "#9edee8",
+    "Other": "#6f7780",
+    "Indonesia": "#122aa8",
+    "Thai 5%": "#2857f5",
+    "Thai 25%": "#3f9bb0",
+    "Viet Nam 5%": "#16a6df"
+  },
+  "subCodeLabels": {
+    "100610": "Paddy / rough",
+    "100620": "Husked brown",
+    "100630": "Milled / semi-milled",
+    "100640": "Broken"
+  },
+  "marketShare": [
+    {
+      "reporter": "India",
+      "value": 10453280266.602,
+      "kg": 17864980975.667,
+      "share": 0.31079503119945895,
+      "unitValue": 0.5851268624825233
+    },
+    {
+      "reporter": "Thailand",
+      "value": 5147342770.256,
+      "kg": 8769044779.223,
+      "share": 0.15303986079730858,
+      "unitValue": 0.5869901340282688
+    },
+    {
+      "reporter": "Viet Nam",
+      "value": 4374646500.511,
+      "kg": 7746856363.252,
+      "share": 0.13006619558043142,
+      "unitValue": 0.5646995755933438
+    },
+    {
+      "reporter": "Pakistan",
+      "value": 2860635610.772,
+      "kg": 4560212000,
+      "share": 0.08505189866005318,
+      "unitValue": 0.6273032066868821
+    },
+    {
+      "reporter": "USA",
+      "value": 2015458871,
+      "kg": 2696883113,
+      "share": 0.05992325726642844,
+      "unitValue": 0.7473289670155608
+    },
+    {
+      "reporter": "China",
+      "value": 983750102,
+      "kg": 1625889537,
+      "share": 0.029248679442797333,
+      "unitValue": 0.6050534674176946
+    },
+    {
+      "reporter": "Italy",
+      "value": 968228349.045,
+      "kg": 675814608.372,
+      "share": 0.0287871895017563,
+      "unitValue": 1.4326833676729902
+    },
+    {
+      "reporter": "Other",
+      "value": 6830658132.266996,
+      "kg": 0,
+      "share": 0.20308788755176577,
+      "unitValue": null
+    }
+  ],
+  "thailandTrend": [
+    {
+      "year": 2013,
+      "value": 4420370445,
+      "kg": 6612619707,
+      "unitValue": 0.6684749223247597
+    },
+    {
+      "year": 2014,
+      "value": 5438804124,
+      "kg": 10969361605,
+      "unitValue": 0.4958177439898518
+    },
+    {
+      "year": 2015,
+      "value": 4612914616.85,
+      "kg": 9795782280.918,
+      "unitValue": 0.47090824240100476
+    },
+    {
+      "year": 2016,
+      "value": 4409652838.62,
+      "kg": 9907893834.385,
+      "unitValue": 0.4450646032677958
+    },
+    {
+      "year": 2017,
+      "value": 5186570155.48,
+      "kg": 11674332842.549,
+      "unitValue": 0.44427122521097767
+    },
+    {
+      "year": 2018,
+      "value": 5619060699.09,
+      "kg": 11088741731.391,
+      "unitValue": 0.5067356455045806
+    },
+    {
+      "year": 2019,
+      "value": 4207420086.382,
+      "kg": 7583661752.751,
+      "unitValue": 0.554800599440731
+    },
+    {
+      "year": 2020,
+      "value": 3731421413.765,
+      "kg": 5734060390.674,
+      "unitValue": 0.6507467936392621
+    },
+    {
+      "year": 2021,
+      "value": 3463413541.541,
+      "kg": 6296680874.529,
+      "unitValue": 0.5500379661213286
+    },
+    {
+      "year": 2022,
+      "value": 3977861214.506,
+      "kg": 7710237350.162,
+      "unitValue": 0.515919424247351
+    },
+    {
+      "year": 2023,
+      "value": 5147342770.256,
+      "kg": 8769044779.223,
+      "unitValue": 0.5869901340282688
+    },
+    {
+      "year": 2024,
+      "value": 6403694423.34,
+      "kg": 9895877870,
+      "unitValue": 0.6471072609690565
+    }
+  ],
+  "thailandTopDestinations": [
+    "USA",
+    "China",
+    "Benin",
+    "South Africa",
+    "Indonesia",
+    "Iraq"
+  ],
+  "thailandDestinations": [
+    {
+      "year": 2013,
+      "USA": 458081459,
+      "China": 251133038,
+      "Benin": 466808343,
+      "South Africa": 231622799,
+      "Indonesia": 52492360,
+      "Iraq": 348101130,
+      "Other": 2612131316
+    },
+    {
+      "year": 2014,
+      "USA": 448948915,
+      "China": 384463424,
+      "Benin": 484949166,
+      "South Africa": 239365615,
+      "Indonesia": 157365240,
+      "Iraq": 40400617,
+      "Other": 3683311149
+    },
+    {
+      "year": 2015,
+      "USA": 411892502.15,
+      "China": 480087910.64,
+      "Benin": 297853703.42,
+      "South Africa": 225078584.12,
+      "Indonesia": 112947698.95,
+      "Iraq": 39793389.35,
+      "Other": 3045260828.2200003
+    },
+    {
+      "year": 2016,
+      "USA": 377095947.41,
+      "China": 479499167.01,
+      "Benin": 520246181.27,
+      "South Africa": 234850742.05,
+      "Indonesia": 161761338.9,
+      "Iraq": 3370513.66,
+      "Other": 2632828948.3199987
+    },
+    {
+      "year": 2017,
+      "USA": 397391403.27,
+      "China": 573695719.96,
+      "Benin": 687169963.91,
+      "South Africa": 312140766.38,
+      "Indonesia": 59795040.02,
+      "Iraq": 38824978.54,
+      "Other": 3117552283.3999977
+    },
+    {
+      "year": 2018,
+      "USA": 551242845.72,
+      "China": 551360929.5,
+      "Benin": 628882328.29,
+      "South Africa": 323758932.27,
+      "Indonesia": 368784006.72,
+      "Iraq": 11271183.08,
+      "Other": 3183760473.51
+    },
+    {
+      "year": 2019,
+      "USA": 624181818.659,
+      "China": 303092820.943,
+      "Benin": 414500211.116,
+      "South Africa": 296758582.988,
+      "Indonesia": 39026039.101,
+      "Iraq": 34346175.193,
+      "Other": 2495514438.381001
+    },
+    {
+      "year": 2020,
+      "USA": 710436214.405,
+      "China": 272583964.149,
+      "Benin": 226304484.071,
+      "South Africa": 319036060.894,
+      "Indonesia": 72241590.937,
+      "Iraq": 9997692.33,
+      "Other": 2120821406.9730008
+    },
+    {
+      "year": 2021,
+      "USA": 522115217.834,
+      "China": 328501073.915,
+      "Benin": 160471320.269,
+      "South Africa": 350989864.525,
+      "Indonesia": 38021029.604,
+      "Iraq": 128429331.58,
+      "Other": 1934885703.8130016
+    },
+    {
+      "year": 2022,
+      "USA": 563100689.17,
+      "China": 385985573.395,
+      "Benin": 135237188.303,
+      "South Africa": 324485657.634,
+      "Indonesia": 42238427.361,
+      "Iraq": 656897386.974,
+      "Other": 1869916291.6720002
+    },
+    {
+      "year": 2023,
+      "USA": 661187274.288,
+      "China": 310847761.924,
+      "Benin": 70327548.077,
+      "South Africa": 456758046.032,
+      "Indonesia": 732414895.081,
+      "Iraq": 419386990.547,
+      "Other": 2496420254.3140006
+    },
+    {
+      "year": 2024,
+      "USA": 832204117.31,
+      "China": 292859490.85,
+      "Benin": 157209208.73,
+      "South Africa": 477432704.96,
+      "Indonesia": 772478925.41,
+      "Iraq": 606783729.05,
+      "Other": 3264726247.029997
+    }
+  ],
+  "indonesiaSuppliers": [
+    "Thailand",
+    "India",
+    "Viet Nam",
+    "Pakistan",
+    "Myanmar"
+  ],
+  "indonesiaImports": [
+    {
+      "year": 2013,
+      "totalValue": 246002090,
+      "kg": 472664654,
+      "unitValue": 0.5204579778034344,
+      "Thailand": 61787486,
+      "India": 44989123,
+      "Viet Nam": 97303337,
+      "Pakistan": 29996855,
+      "Myanmar": 6498946
+    },
+    {
+      "year": 2014,
+      "totalValue": 388178457,
+      "kg": 844163741,
+      "unitValue": 0.4598378704825229,
+      "Thailand": 175387445,
+      "India": 34299497,
+      "Viet Nam": 143536034,
+      "Pakistan": 23909265,
+      "Myanmar": 5082752
+    },
+    {
+      "year": 2015,
+      "totalValue": 351602090,
+      "kg": 861601001,
+      "unitValue": 0.40807994604453807,
+      "Thailand": 66772380,
+      "India": 13671676,
+      "Viet Nam": 202563058,
+      "Pakistan": 62949167,
+      "Myanmar": 2732250
+    },
+    {
+      "year": 2016,
+      "totalValue": 531841557,
+      "kg": 1283178527,
+      "unitValue": 0.4144719895238708,
+      "Thailand": 243131232,
+      "India": 15795013,
+      "Viet Nam": 212602762,
+      "Pakistan": 49124112,
+      "Myanmar": 6382760
+    },
+    {
+      "year": 2017,
+      "totalValue": 143641724,
+      "kg": 305274646,
+      "unitValue": 0.4705327674018497,
+      "Thailand": 60286944,
+      "India": 13397145,
+      "Viet Nam": 6761286,
+      "Pakistan": 34793125,
+      "Myanmar": 19546137
+    },
+    {
+      "year": 2018,
+      "totalValue": 1037128422,
+      "kg": 2253824565,
+      "unitValue": 0.46016377587933516,
+      "Thailand": 386533704,
+      "India": 139158549,
+      "Viet Nam": 360745642,
+      "Pakistan": 134415950,
+      "Myanmar": 15161398
+    },
+    {
+      "year": 2019,
+      "totalValue": 184254091,
+      "kg": 444508796,
+      "unitValue": 0.41451168718830034,
+      "Thailand": 38561470,
+      "India": 3018528,
+      "Viet Nam": 16609470,
+      "Pakistan": 67819907,
+      "Myanmar": 56287188
+    },
+    {
+      "year": 2020,
+      "totalValue": 195409001,
+      "kg": 356286267,
+      "unitValue": 0.5484606595852879,
+      "Thailand": 76301641,
+      "India": 4849296,
+      "Viet Nam": 51107456,
+      "Pakistan": 41519847,
+      "Myanmar": 21147827
+    },
+    {
+      "year": 2021,
+      "totalValue": 183801804,
+      "kg": 407741433,
+      "unitValue": 0.45078029634530664,
+      "Thailand": 41322578,
+      "India": 86276269,
+      "Viet Nam": 32474509,
+      "Pakistan": 20322090,
+      "Myanmar": 1609412
+    },
+    {
+      "year": 2022,
+      "totalValue": 202042182,
+      "kg": 429206978,
+      "unitValue": 0.4707336841107928,
+      "Thailand": 44092018,
+      "India": 77739707,
+      "Viet Nam": 42464321,
+      "Pakistan": 35843488,
+      "Myanmar": 1478240
+    },
+    {
+      "year": 2023,
+      "totalValue": 1789023884,
+      "kg": 3062857605,
+      "unitValue": 0.5841028590684352,
+      "Thailand": 804815845,
+      "India": 35504984,
+      "Viet Nam": 668871308,
+      "Pakistan": 182322471,
+      "Myanmar": 88822870
+    },
+    {
+      "year": 2024,
+      "totalValue": 2710255303,
+      "kg": 0,
+      "unitValue": null,
+      "Thailand": 862780798,
+      "India": 124541549,
+      "Viet Nam": 752859648,
+      "Pakistan": 472410474,
+      "Myanmar": 480766244
+    }
+  ],
+  "exporterTrends": [
+    {
+      "reporter": "India",
+      "values": [
+        {
+          "year": 2013,
+          "value": 8169518971,
+          "kg": 11387081736,
+          "unitValue": 0.717437457673835
+        },
+        {
+          "year": 2014,
+          "value": 7905650029,
+          "kg": 11162015354,
+          "unitValue": 0.7082636762515243
+        },
+        {
+          "year": 2015,
+          "value": 6380081547,
+          "kg": 11025080007,
+          "unitValue": 0.5786880043454726
+        },
+        {
+          "year": 2016,
+          "value": 5315534717,
+          "kg": 9907060775,
+          "unitValue": 0.5365400331865835
+        },
+        {
+          "year": 2017,
+          "value": 7075758536.924,
+          "kg": 12120541030.471,
+          "unitValue": 0.5837824004007384
+        },
+        {
+          "year": 2018,
+          "value": 7346174265.337,
+          "kg": 11665624866.746,
+          "unitValue": 0.6297283128208575
+        },
+        {
+          "year": 2019,
+          "value": 6800670444.511,
+          "kg": 9819123487.608,
+          "unitValue": 0.6925944513370903
+        },
+        {
+          "year": 2020,
+          "value": 7980027658.753,
+          "kg": 14610588921.787,
+          "unitValue": 0.5461811088842116
+        },
+        {
+          "year": 2021,
+          "value": 9623556833.454,
+          "kg": 21279907060.797,
+          "unitValue": 0.45223678872089806
+        },
+        {
+          "year": 2022,
+          "value": 10766622668.616,
+          "kg": 22236585451.919,
+          "unitValue": 0.4841850693262283
+        },
+        {
+          "year": 2023,
+          "value": 10453280266.602,
+          "kg": 17864980975.667,
+          "unitValue": 0.5851268624825233
+        },
+        {
+          "year": 2024,
+          "value": 11647536382.854,
+          "kg": 18042917409.457,
+          "unitValue": 0.6455461785104148
+        }
+      ]
+    },
+    {
+      "reporter": "Thailand",
+      "values": [
+        {
+          "year": 2013,
+          "value": 4420370445,
+          "kg": 6612619707,
+          "unitValue": 0.6684749223247597
+        },
+        {
+          "year": 2014,
+          "value": 5438804124,
+          "kg": 10969361605,
+          "unitValue": 0.4958177439898518
+        },
+        {
+          "year": 2015,
+          "value": 4612914616.85,
+          "kg": 9795782280.918,
+          "unitValue": 0.47090824240100476
+        },
+        {
+          "year": 2016,
+          "value": 4409652838.62,
+          "kg": 9907893834.385,
+          "unitValue": 0.4450646032677958
+        },
+        {
+          "year": 2017,
+          "value": 5186570155.48,
+          "kg": 11674332842.549,
+          "unitValue": 0.44427122521097767
+        },
+        {
+          "year": 2018,
+          "value": 5619060699.09,
+          "kg": 11088741731.391,
+          "unitValue": 0.5067356455045806
+        },
+        {
+          "year": 2019,
+          "value": 4207420086.382,
+          "kg": 7583661752.751,
+          "unitValue": 0.554800599440731
+        },
+        {
+          "year": 2020,
+          "value": 3731421413.765,
+          "kg": 5734060390.674,
+          "unitValue": 0.6507467936392621
+        },
+        {
+          "year": 2021,
+          "value": 3463413541.541,
+          "kg": 6296680874.529,
+          "unitValue": 0.5500379661213286
+        },
+        {
+          "year": 2022,
+          "value": 3977861214.506,
+          "kg": 7710237350.162,
+          "unitValue": 0.515919424247351
+        },
+        {
+          "year": 2023,
+          "value": 5147342770.256,
+          "kg": 8769044779.223,
+          "unitValue": 0.5869901340282688
+        },
+        {
+          "year": 2024,
+          "value": 6403694423.34,
+          "kg": 9895877870,
+          "unitValue": 0.6471072609690565
+        }
+      ]
+    },
+    {
+      "reporter": "Viet Nam",
+      "values": [
+        {
+          "year": 2013,
+          "value": 2926254791,
+          "kg": 6594736362,
+          "unitValue": 0.44372581864857874
+        },
+        {
+          "year": 2014,
+          "value": 2936931047,
+          "kg": 6334785584,
+          "unitValue": 0.4636196455358985
+        },
+        {
+          "year": 2015,
+          "value": 2807904187,
+          "kg": 6603082714,
+          "unitValue": 0.4252414074787554
+        },
+        {
+          "year": 2016,
+          "value": 2159977099.74,
+          "kg": 4811187989.362,
+          "unitValue": 0.4489488052672057
+        },
+        {
+          "year": 2017,
+          "value": 2634588015.2,
+          "kg": 5820509495.254,
+          "unitValue": 0.4526387281642996
+        },
+        {
+          "year": 2018,
+          "value": 2621440197.64,
+          "kg": 2892113778.04,
+          "unitValue": 0.9064097745893535
+        },
+        {
+          "year": 2019,
+          "value": 2434252479.74,
+          "kg": 5466974085.892,
+          "unitValue": 0.4452650481775282
+        },
+        {
+          "year": 2020,
+          "value": 2790951386.202,
+          "kg": 5632507572.78,
+          "unitValue": 0.4955077911816262
+        },
+        {
+          "year": 2021,
+          "value": 3006262348.632,
+          "kg": 5711671372.475,
+          "unitValue": 0.5263367152247971
+        },
+        {
+          "year": 2022,
+          "value": 3193391708.184,
+          "kg": 6563514474.142,
+          "unitValue": 0.4865368577710722
+        },
+        {
+          "year": 2023,
+          "value": 4374646500.511,
+          "kg": 7746856363.252,
+          "unitValue": 0.5646995755933438
+        },
+        {
+          "year": 2024,
+          "value": null,
+          "kg": null,
+          "unitValue": null
+        }
+      ]
+    },
+    {
+      "reporter": "Pakistan",
+      "values": [
+        {
+          "year": 2013,
+          "value": 2110992349,
+          "kg": 3849267984,
+          "unitValue": 0.5484139731955852
+        },
+        {
+          "year": 2014,
+          "value": 2199635955,
+          "kg": 3778598008,
+          "unitValue": 0.5821301843548741
+        },
+        {
+          "year": 2015,
+          "value": 1927200362,
+          "kg": 4055234000,
+          "unitValue": 0.47523776975631987
+        },
+        {
+          "year": 2016,
+          "value": 1703048708,
+          "kg": 3958260968,
+          "unitValue": 0.43025174988917003
+        },
+        {
+          "year": 2017,
+          "value": 1743502592.855,
+          "kg": 3656823000,
+          "unitValue": 0.47678068991991135
+        },
+        {
+          "year": 2018,
+          "value": 2001812517.18,
+          "kg": 3932390000,
+          "unitValue": 0.5090574732363778
+        },
+        {
+          "year": 2019,
+          "value": 2270300117.842,
+          "kg": 4589123276.843,
+          "unitValue": 0.49471325586263387
+        },
+        {
+          "year": 2020,
+          "value": 2101267787.127,
+          "kg": 3985839068.988,
+          "unitValue": 0.5271832983614438
+        },
+        {
+          "year": 2021,
+          "value": 2152502752.565,
+          "kg": 3985944000,
+          "unitValue": 0.5400233301233033
+        },
+        {
+          "year": 2022,
+          "value": 2322278001.899,
+          "kg": 4603723000,
+          "unitValue": 0.5044347806979265
+        },
+        {
+          "year": 2023,
+          "value": 2860635610.772,
+          "kg": 4560212000,
+          "unitValue": 0.6273032066868821
+        },
+        {
+          "year": 2024,
+          "value": 4193488421.816,
+          "kg": 6558200001.163,
+          "unitValue": 0.639426736158145
+        }
+      ]
+    },
+    {
+      "reporter": "USA",
+      "values": [
+        {
+          "year": 2013,
+          "value": 2183584834,
+          "kg": 3762400303,
+          "unitValue": 0.5803701515383383
+        },
+        {
+          "year": 2014,
+          "value": 1992284583,
+          "kg": 3420148461,
+          "unitValue": 0.5825140650232142
+        },
+        {
+          "year": 2015,
+          "value": 1993146720,
+          "kg": 3854386433,
+          "unitValue": 0.517111284674346
+        },
+        {
+          "year": 2016,
+          "value": 1793600757,
+          "kg": 3887580926,
+          "unitValue": 0.46136679625225635
+        },
+        {
+          "year": 2017,
+          "value": 1718138963,
+          "kg": 3834043565,
+          "unitValue": 0.4481271362392566
+        },
+        {
+          "year": 2018,
+          "value": 1690925504,
+          "kg": 3194362833,
+          "unitValue": 0.5293467249654792
+        },
+        {
+          "year": 2019,
+          "value": 1877045451,
+          "kg": 3628565898,
+          "unitValue": 0.5172967788829723
+        },
+        {
+          "year": 2020,
+          "value": 1888783288,
+          "kg": 3299145898,
+          "unitValue": 0.5725067476236845
+        },
+        {
+          "year": 2021,
+          "value": 1928547771,
+          "kg": 3384687786,
+          "unitValue": 0.5697860165942052
+        },
+        {
+          "year": 2022,
+          "value": 1703807158,
+          "kg": 2480775509,
+          "unitValue": 0.6868042480340368
+        },
+        {
+          "year": 2023,
+          "value": 2015458871,
+          "kg": 2696883113,
+          "unitValue": 0.7473289670155608
+        },
+        {
+          "year": 2024,
+          "value": 2439625999,
+          "kg": 3829252235,
+          "unitValue": 0.6371024548086475
+        }
+      ]
+    },
+    {
+      "reporter": "Myanmar",
+      "values": [
+        {
+          "year": 2013,
+          "value": 429024440,
+          "kg": 627143968,
+          "unitValue": 0.6840924283592886
+        },
+        {
+          "year": 2014,
+          "value": 621313785.104,
+          "kg": 1562479585.016,
+          "unitValue": 0.39764601794630017
+        },
+        {
+          "year": 2015,
+          "value": 611826012.175,
+          "kg": 1621977595,
+          "unitValue": 0.3772099035529526
+        },
+        {
+          "year": 2016,
+          "value": 438935552.27,
+          "kg": 573162863.393,
+          "unitValue": 0.7658129657451925
+        },
+        {
+          "year": 2017,
+          "value": 1030823789.13,
+          "kg": 2233249320.768,
+          "unitValue": 0.4615802541811616
+        },
+        {
+          "year": 2018,
+          "value": 883377958.88,
+          "kg": 1724029283.784,
+          "unitValue": 0.5123915047087313
+        },
+        {
+          "year": 2019,
+          "value": 782429121.289,
+          "kg": 2328328849.6,
+          "unitValue": 0.336047513830969
+        },
+        {
+          "year": 2020,
+          "value": 773175331.38,
+          "kg": 1951321584,
+          "unitValue": 0.3962316297424812
+        },
+        {
+          "year": 2021,
+          "value": 670697748.95,
+          "kg": 1685340197.4,
+          "unitValue": 0.39795985996459093
+        },
+        {
+          "year": 2022,
+          "value": 786838753.015,
+          "kg": 2156557236.443,
+          "unitValue": 0.3648587386035729
+        },
+        {
+          "year": 2023,
+          "value": 743513240.39,
+          "kg": 1595314805.3,
+          "unitValue": 0.46606051540415677
+        },
+        {
+          "year": 2024,
+          "value": 1343723875.395,
+          "kg": 2759760603.12,
+          "unitValue": 0.486898709212631
+        }
+      ]
+    },
+    {
+      "reporter": "Cambodia",
+      "values": [
+        {
+          "year": 2013,
+          "value": 251368953,
+          "kg": 352147338,
+          "unitValue": 0.7138175583766588
+        },
+        {
+          "year": 2014,
+          "value": 231485206,
+          "kg": 347266723,
+          "unitValue": 0.666591961361066
+        },
+        {
+          "year": 2015,
+          "value": 284905325,
+          "kg": 465798642,
+          "unitValue": 0.6116491103896349
+        },
+        {
+          "year": 2016,
+          "value": 305886025,
+          "kg": 530753019,
+          "unitValue": 0.5763246068318643
+        },
+        {
+          "year": 2017,
+          "value": 341216958.18,
+          "kg": 429079321.958,
+          "unitValue": 0.7952304870412741
+        },
+        {
+          "year": 2018,
+          "value": 410747352.45,
+          "kg": 440544090.551,
+          "unitValue": 0.9323637775648461
+        },
+        {
+          "year": 2019,
+          "value": 421107600.83,
+          "kg": 555456801.7,
+          "unitValue": 0.7581284440863476
+        },
+        {
+          "year": 2020,
+          "value": 470664749.09,
+          "kg": 654287430.4,
+          "unitValue": 0.7193547166300568
+        },
+        {
+          "year": 2021,
+          "value": 422452534.75,
+          "kg": 635267670.4,
+          "unitValue": 0.6649992663470508
+        },
+        {
+          "year": 2022,
+          "value": 415995401.79,
+          "kg": 641734747.2,
+          "unitValue": 0.648235744760682
+        },
+        {
+          "year": 2023,
+          "value": 815034482.768,
+          "kg": 1789484162,
+          "unitValue": 0.45545777944024074
+        },
+        {
+          "year": 2024,
+          "value": 1889425383.802,
+          "kg": 5663177384.87,
+          "unitValue": 0.3336334455724227
+        }
+      ]
+    }
+  ],
+  "valueIndex": [
+    {
+      "reporter": "India",
+      "values": [
+        {
+          "year": 2013,
+          "index": 100
+        },
+        {
+          "year": 2014,
+          "index": 96.77007981820378
+        },
+        {
+          "year": 2015,
+          "index": 78.09617150835795
+        },
+        {
+          "year": 2016,
+          "index": 65.06545533303714
+        },
+        {
+          "year": 2017,
+          "index": 86.6116911172052
+        },
+        {
+          "year": 2018,
+          "index": 89.9217480418897
+        },
+        {
+          "year": 2019,
+          "index": 83.24444154731616
+        },
+        {
+          "year": 2020,
+          "index": 97.68050832711629
+        },
+        {
+          "year": 2021,
+          "index": 117.79832897892173
+        },
+        {
+          "year": 2022,
+          "index": 131.7901666773178
+        },
+        {
+          "year": 2023,
+          "index": 127.95466053397821
+        },
+        {
+          "year": 2024,
+          "index": 142.573099153086
+        }
+      ]
+    },
+    {
+      "reporter": "Thailand",
+      "values": [
+        {
+          "year": 2013,
+          "index": 100
+        },
+        {
+          "year": 2014,
+          "index": 123.03955498010303
+        },
+        {
+          "year": 2015,
+          "index": 104.35583791552565
+        },
+        {
+          "year": 2016,
+          "index": 99.75754053843784
+        },
+        {
+          "year": 2017,
+          "index": 117.33338234913475
+        },
+        {
+          "year": 2018,
+          "index": 127.11741626645502
+        },
+        {
+          "year": 2019,
+          "index": 95.18252234133739
+        },
+        {
+          "year": 2020,
+          "index": 84.41422410616538
+        },
+        {
+          "year": 2021,
+          "index": 78.3512057334145
+        },
+        {
+          "year": 2022,
+          "index": 89.98931795423313
+        },
+        {
+          "year": 2023,
+          "index": 116.44595932176449
+        },
+        {
+          "year": 2024,
+          "index": 144.86782279940792
+        }
+      ]
+    },
+    {
+      "reporter": "Viet Nam",
+      "values": [
+        {
+          "year": 2013,
+          "index": 100
+        },
+        {
+          "year": 2014,
+          "index": 100.3648436914255
+        },
+        {
+          "year": 2015,
+          "index": 95.95556052179737
+        },
+        {
+          "year": 2016,
+          "index": 73.81370570953813
+        },
+        {
+          "year": 2017,
+          "index": 90.03276212662507
+        },
+        {
+          "year": 2018,
+          "index": 89.58345683713226
+        },
+        {
+          "year": 2019,
+          "index": 83.18662090624493
+        },
+        {
+          "year": 2020,
+          "index": 95.37622611625824
+        },
+        {
+          "year": 2021,
+          "index": 102.7341282064047
+        },
+        {
+          "year": 2022,
+          "index": 109.12896983562767
+        },
+        {
+          "year": 2023,
+          "index": 149.49643188849032
+        },
+        {
+          "year": 2024,
+          "index": null
+        }
+      ]
+    }
+  ],
+  "priceComparison": [
+    {
+      "reporter": "Thailand",
+      "values": [
+        {
+          "year": 2013,
+          "unitValue": 0.6684749223247597
+        },
+        {
+          "year": 2014,
+          "unitValue": 0.4958177439898518
+        },
+        {
+          "year": 2015,
+          "unitValue": 0.47090824240100476
+        },
+        {
+          "year": 2016,
+          "unitValue": 0.4450646032677958
+        },
+        {
+          "year": 2017,
+          "unitValue": 0.44427122521097767
+        },
+        {
+          "year": 2018,
+          "unitValue": 0.5067356455045806
+        },
+        {
+          "year": 2019,
+          "unitValue": 0.554800599440731
+        },
+        {
+          "year": 2020,
+          "unitValue": 0.6507467936392621
+        },
+        {
+          "year": 2021,
+          "unitValue": 0.5500379661213286
+        },
+        {
+          "year": 2022,
+          "unitValue": 0.515919424247351
+        },
+        {
+          "year": 2023,
+          "unitValue": 0.5869901340282688
+        },
+        {
+          "year": 2024,
+          "unitValue": 0.6471072609690565
+        }
+      ]
+    },
+    {
+      "reporter": "India",
+      "values": [
+        {
+          "year": 2013,
+          "unitValue": 0.717437457673835
+        },
+        {
+          "year": 2014,
+          "unitValue": 0.7082636762515243
+        },
+        {
+          "year": 2015,
+          "unitValue": 0.5786880043454726
+        },
+        {
+          "year": 2016,
+          "unitValue": 0.5365400331865835
+        },
+        {
+          "year": 2017,
+          "unitValue": 0.5837824004007384
+        },
+        {
+          "year": 2018,
+          "unitValue": 0.6297283128208575
+        },
+        {
+          "year": 2019,
+          "unitValue": 0.6925944513370903
+        },
+        {
+          "year": 2020,
+          "unitValue": 0.5461811088842116
+        },
+        {
+          "year": 2021,
+          "unitValue": 0.45223678872089806
+        },
+        {
+          "year": 2022,
+          "unitValue": 0.4841850693262283
+        },
+        {
+          "year": 2023,
+          "unitValue": 0.5851268624825233
+        },
+        {
+          "year": 2024,
+          "unitValue": 0.6455461785104148
+        }
+      ]
+    },
+    {
+      "reporter": "Viet Nam",
+      "values": [
+        {
+          "year": 2013,
+          "unitValue": 0.44372581864857874
+        },
+        {
+          "year": 2014,
+          "unitValue": 0.4636196455358985
+        },
+        {
+          "year": 2015,
+          "unitValue": 0.4252414074787554
+        },
+        {
+          "year": 2016,
+          "unitValue": 0.4489488052672057
+        },
+        {
+          "year": 2017,
+          "unitValue": 0.4526387281642996
+        },
+        {
+          "year": 2018,
+          "unitValue": 0.9064097745893535
+        },
+        {
+          "year": 2019,
+          "unitValue": 0.4452650481775282
+        },
+        {
+          "year": 2020,
+          "unitValue": 0.4955077911816262
+        },
+        {
+          "year": 2021,
+          "unitValue": 0.5263367152247971
+        },
+        {
+          "year": 2022,
+          "unitValue": 0.4865368577710722
+        },
+        {
+          "year": 2023,
+          "unitValue": 0.5646995755933438
+        },
+        {
+          "year": 2024,
+          "unitValue": null
+        }
+      ]
+    },
+    {
+      "reporter": "Pakistan",
+      "values": [
+        {
+          "year": 2013,
+          "unitValue": 0.5484139731955852
+        },
+        {
+          "year": 2014,
+          "unitValue": 0.5821301843548741
+        },
+        {
+          "year": 2015,
+          "unitValue": 0.47523776975631987
+        },
+        {
+          "year": 2016,
+          "unitValue": 0.43025174988917003
+        },
+        {
+          "year": 2017,
+          "unitValue": 0.47678068991991135
+        },
+        {
+          "year": 2018,
+          "unitValue": 0.5090574732363778
+        },
+        {
+          "year": 2019,
+          "unitValue": 0.49471325586263387
+        },
+        {
+          "year": 2020,
+          "unitValue": 0.5271832983614438
+        },
+        {
+          "year": 2021,
+          "unitValue": 0.5400233301233033
+        },
+        {
+          "year": 2022,
+          "unitValue": 0.5044347806979265
+        },
+        {
+          "year": 2023,
+          "unitValue": 0.6273032066868821
+        },
+        {
+          "year": 2024,
+          "unitValue": 0.639426736158145
+        }
+      ]
+    }
+  ],
+  "commodityBreakdown": [
+    {
+      "100610": 1.289,
+      "100620": 67134019.227,
+      "100630": 4580041522.522,
+      "100640": 500167227.217,
+      "reporter": "Thailand",
+      "100610Kg": 5,
+      "100610UnitValue": 0.2578,
+      "100620Kg": 93895338,
+      "100620UnitValue": 0.7149877795530167,
+      "100630Kg": 7652708618.223,
+      "100630UnitValue": 0.5984863335336961,
+      "100640Kg": 1022440818,
+      "100640UnitValue": 0.48918941655261655
+    },
+    {
+      "100610": 155909670.776,
+      "100620": 54733102.966,
+      "100630": 9914203227.292,
+      "100640": 328434265.569,
+      "reporter": "India",
+      "100610Kg": 444995627.848,
+      "100610UnitValue": 0.3503622530629785,
+      "100620Kg": 122770447.246,
+      "100620UnitValue": 0.4458165966955314,
+      "100630Kg": 16325729672,
+      "100630UnitValue": 0.6072747391068034,
+      "100640Kg": 971485228.573,
+      "100640UnitValue": 0.33807437921771816
+    },
+    {
+      "100610": 2054837.312,
+      "100620": 47631197.651,
+      "100630": 4060727367.804,
+      "100640": 264233097.744,
+      "reporter": "Viet Nam",
+      "100610Kg": 2719672.624,
+      "100610UnitValue": 0.7555458307249557,
+      "100620Kg": 81063641.71,
+      "100620UnitValue": 0.5875778172093177,
+      "100630Kg": 7134382700.115,
+      "100630UnitValue": 0.5691771157354013,
+      "100640Kg": 528690348.802,
+      "100640UnitValue": 0.49978801077558166
+    },
+    {
+      "100610": 524234.527,
+      "100620": 343080028.665,
+      "100630": 2110844644.324,
+      "100640": 406186703.257,
+      "reporter": "Pakistan",
+      "100610Kg": 3098000,
+      "100610UnitValue": 0.16921708424790188,
+      "100620Kg": 287147000,
+      "100620UnitValue": 1.194788831730786,
+      "100630Kg": 3228022000,
+      "100630UnitValue": 0.6539127194064972,
+      "100640Kg": 1041945000,
+      "100640UnitValue": 0.38983507119569655
+    }
+  ],
+  "premiumStrategy": [
+    {
+      "reporter": "Thailand",
+      "code": "100610",
+      "label": "Paddy / rough",
+      "value": 1.289,
+      "kg": 5,
+      "unitValue": 0.2578
+    },
+    {
+      "reporter": "Thailand",
+      "code": "100620",
+      "label": "Husked brown",
+      "value": 67134019.227,
+      "kg": 93895338,
+      "unitValue": 0.7149877795530167
+    },
+    {
+      "reporter": "Thailand",
+      "code": "100630",
+      "label": "Milled / semi-milled",
+      "value": 4580041522.522,
+      "kg": 7652708618.223,
+      "unitValue": 0.5984863335336961
+    },
+    {
+      "reporter": "Thailand",
+      "code": "100640",
+      "label": "Broken",
+      "value": 500167227.217,
+      "kg": 1022440818,
+      "unitValue": 0.48918941655261655
+    },
+    {
+      "reporter": "India",
+      "code": "100610",
+      "label": "Paddy / rough",
+      "value": 155909670.776,
+      "kg": 444995627.848,
+      "unitValue": 0.3503622530629785
+    },
+    {
+      "reporter": "India",
+      "code": "100620",
+      "label": "Husked brown",
+      "value": 54733102.966,
+      "kg": 122770447.246,
+      "unitValue": 0.4458165966955314
+    },
+    {
+      "reporter": "India",
+      "code": "100630",
+      "label": "Milled / semi-milled",
+      "value": 9914203227.292,
+      "kg": 16325729672,
+      "unitValue": 0.6072747391068034
+    },
+    {
+      "reporter": "India",
+      "code": "100640",
+      "label": "Broken",
+      "value": 328434265.569,
+      "kg": 971485228.573,
+      "unitValue": 0.33807437921771816
+    },
+    {
+      "reporter": "Viet Nam",
+      "code": "100610",
+      "label": "Paddy / rough",
+      "value": 2054837.312,
+      "kg": 2719672.624,
+      "unitValue": 0.7555458307249557
+    },
+    {
+      "reporter": "Viet Nam",
+      "code": "100620",
+      "label": "Husked brown",
+      "value": 47631197.651,
+      "kg": 81063641.71,
+      "unitValue": 0.5875778172093177
+    },
+    {
+      "reporter": "Viet Nam",
+      "code": "100630",
+      "label": "Milled / semi-milled",
+      "value": 4060727367.804,
+      "kg": 7134382700.115,
+      "unitValue": 0.5691771157354013
+    },
+    {
+      "reporter": "Viet Nam",
+      "code": "100640",
+      "label": "Broken",
+      "value": 264233097.744,
+      "kg": 528690348.802,
+      "unitValue": 0.49978801077558166
+    }
+  ],
+  "concentration": [
+    {
+      "reporter": "Thailand",
+      "hhi": 0.06442122911808172,
+      "top5Share": 0.501345079014457,
+      "topMarkets": [
+        {
+          "partner": "Indonesia",
+          "value": 732414895.081
+        },
+        {
+          "partner": "USA",
+          "value": 661187274.288
+        },
+        {
+          "partner": "South Africa",
+          "value": 456758046.032
+        },
+        {
+          "partner": "Iraq",
+          "value": 419386990.547
+        },
+        {
+          "partner": "China",
+          "value": 310847761.924
+        }
+      ]
+    },
+    {
+      "reporter": "India",
+      "hhi": 0.041027280284735845,
+      "top5Share": 0.3616742184487748,
+      "topMarkets": [
+        {
+          "partner": "Saudi Arabia",
+          "value": 1279221279.089
+        },
+        {
+          "partner": "Iran",
+          "value": 734286706.897
+        },
+        {
+          "partner": "Iraq",
+          "value": 732897981.06
+        },
+        {
+          "partner": "Benin",
+          "value": 570618344.193
+        },
+        {
+          "partner": "United Arab Emirates",
+          "value": 463657659.411
+        }
+      ]
+    },
+    {
+      "reporter": "Viet Nam",
+      "hhi": 0.21092606745258996,
+      "top5Share": 0.814822904259493,
+      "topMarkets": [
+        {
+          "partner": "Philippines",
+          "value": 1753537396.959
+        },
+        {
+          "partner": "Indonesia",
+          "value": 640252650.5
+        },
+        {
+          "partner": "China",
+          "value": 530614111.605
+        },
+        {
+          "partner": "Ghana",
+          "value": 360872537.964
+        },
+        {
+          "partner": "Côte d'Ivoire",
+          "value": 279285469.627
+        }
+      ]
+    },
+    {
+      "reporter": "Pakistan",
+      "hhi": 0.04054212510440121,
+      "top5Share": 0.35151233166613666,
+      "topMarkets": [
+        {
+          "partner": "Indonesia",
+          "value": 219317855.428
+        },
+        {
+          "partner": "Afghanistan",
+          "value": 211884999.731
+        },
+        {
+          "partner": "Malaysia",
+          "value": 208412757.385
+        },
+        {
+          "partner": "United Arab Emirates",
+          "value": 188184612.613
+        },
+        {
+          "partner": "Kenya",
+          "value": 177748468.433
+        }
+      ]
+    },
+    {
+      "reporter": "USA",
+      "hhi": 0.10252607612377336,
+      "top5Share": 0.6543498763364246,
+      "topMarkets": [
+        {
+          "partner": "Japan",
+          "value": 413908423
+        },
+        {
+          "partner": "Mexico",
+          "value": 278165839
+        },
+        {
+          "partner": "Haiti",
+          "value": 264488652
+        },
+        {
+          "partner": "Canada",
+          "value": 213094418
+        },
+        {
+          "partner": "Iraq",
+          "value": 149157931
+        }
+      ]
+    }
+  ],
+  "competitiveness": [
+    {
+      "reporter": "India",
+      "value": 10453280266.602,
+      "kg": 17864980975.667,
+      "share": 0.31079503119945895,
+      "unitValue": 0.5851268624825233
+    },
+    {
+      "reporter": "Thailand",
+      "value": 5147342770.256,
+      "kg": 8769044779.223,
+      "share": 0.15303986079730858,
+      "unitValue": 0.5869901340282688
+    },
+    {
+      "reporter": "Viet Nam",
+      "value": 4374646500.511,
+      "kg": 7746856363.252,
+      "share": 0.13006619558043142,
+      "unitValue": 0.5646995755933438
+    },
+    {
+      "reporter": "Pakistan",
+      "value": 2860635610.772,
+      "kg": 4560212000,
+      "share": 0.08505189866005318,
+      "unitValue": 0.6273032066868821
+    },
+    {
+      "reporter": "USA",
+      "value": 2015458871,
+      "kg": 2696883113,
+      "share": 0.05992325726642844,
+      "unitValue": 0.7473289670155608
+    },
+    {
+      "reporter": "Cambodia",
+      "value": 815034482.768,
+      "kg": 1789484162,
+      "share": 0.02423245728040327,
+      "unitValue": 0.45545777944024074
+    },
+    {
+      "reporter": "Myanmar",
+      "value": 743513240.39,
+      "kg": 1595314805.3,
+      "share": 0.022106000685977692,
+      "unitValue": 0.46606051540415677
+    }
+  ],
+  "benchmarkPrices": [
+    {
+      "year": 2013,
+      "thai5": 505.89166666666665,
+      "thai25": 472.9597222222225,
+      "vietnam5": 392.4020794973
+    },
+    {
+      "year": 2014,
+      "thai5": 422.8333333333333,
+      "thai25": 382.1666666666667,
+      "vietnam5": 407.2091666666667
+    },
+    {
+      "year": 2015,
+      "thai5": 386,
+      "thai25": 372.5833333333333,
+      "vietnam5": 351.8358333333333
+    },
+    {
+      "year": 2016,
+      "thai5": 396.1666666666667,
+      "thai25": 385.3333333333333,
+      "vietnam5": 356.09666666666664
+    },
+    {
+      "year": 2017,
+      "thai5": 398.9166666666667,
+      "thai25": 384.6666666666667,
+      "vietnam5": 363.24666666666667
+    },
+    {
+      "year": 2018,
+      "thai5": 420.6666666666667,
+      "thai25": 408.0833333333333,
+      "vietnam5": 406.14416666666665
+    },
+    {
+      "year": 2019,
+      "thai5": 418,
+      "thai25": 410.4166666666667,
+      "vietnam5": 351.88416666666666
+    },
+    {
+      "year": 2020,
+      "thai5": 496.75,
+      "thai25": 481.8333333333333,
+      "vietnam5": 427.96000000000004
+    },
+    {
+      "year": 2021,
+      "thai5": 458.25,
+      "thai25": 448.25,
+      "vietnam5": 446.3475
+    },
+    {
+      "year": 2022,
+      "thai5": 436.75,
+      "thai25": 429.6666666666667,
+      "vietnam5": 404.52833333333336
+    },
+    {
+      "year": 2023,
+      "thai5": 553.6666666666666,
+      "thai25": 532.9166666666666,
+      "vietnam5": 523.6825
+    },
+    {
+      "year": 2024,
+      "thai5": 588.4166666666666,
+      "thai25": 559.0833333333334,
+      "vietnam5": 557.47
+    }
+  ],
+  "exchangeRates": [
+    {
+      "reporter": "India",
+      "iso": "IND",
+      "year": 2024,
+      "exchangeRate": 83.669281580941
+    },
+    {
+      "reporter": "India",
+      "iso": "IND",
+      "year": 2023,
+      "exchangeRate": 82.5992764460784
+    },
+    {
+      "reporter": "India",
+      "iso": "IND",
+      "year": 2022,
+      "exchangeRate": 78.6044905829916
+    },
+    {
+      "reporter": "India",
+      "iso": "IND",
+      "year": 2021,
+      "exchangeRate": 73.9180128154351
+    },
+    {
+      "reporter": "India",
+      "iso": "IND",
+      "year": 2020,
+      "exchangeRate": 74.0995668836052
+    },
+    {
+      "reporter": "India",
+      "iso": "IND",
+      "year": 2019,
+      "exchangeRate": 70.4203405359551
+    },
+    {
+      "reporter": "India",
+      "iso": "IND",
+      "year": 2018,
+      "exchangeRate": 68.3894670935422
+    },
+    {
+      "reporter": "India",
+      "iso": "IND",
+      "year": 2017,
+      "exchangeRate": 65.1215686450659
+    },
+    {
+      "reporter": "India",
+      "iso": "IND",
+      "year": 2016,
+      "exchangeRate": 67.1953128073894
+    },
+    {
+      "reporter": "India",
+      "iso": "IND",
+      "year": 2015,
+      "exchangeRate": 64.1519444632786
+    },
+    {
+      "reporter": "India",
+      "iso": "IND",
+      "year": 2014,
+      "exchangeRate": 61.0295144607843
+    },
+    {
+      "reporter": "India",
+      "iso": "IND",
+      "year": 2013,
+      "exchangeRate": 58.5978454166667
+    },
+    {
+      "reporter": "Cambodia",
+      "iso": "KHM",
+      "year": 2024,
+      "exchangeRate": 4072.39723921642
+    },
+    {
+      "reporter": "Cambodia",
+      "iso": "KHM",
+      "year": 2023,
+      "exchangeRate": 4110.65274641577
+    },
+    {
+      "reporter": "Cambodia",
+      "iso": "KHM",
+      "year": 2022,
+      "exchangeRate": 4102.03786482335
+    },
+    {
+      "reporter": "Cambodia",
+      "iso": "KHM",
+      "year": 2021,
+      "exchangeRate": 4098.72279505888
+    },
+    {
+      "reporter": "Cambodia",
+      "iso": "KHM",
+      "year": 2020,
+      "exchangeRate": 4092.78321900878
+    },
+    {
+      "reporter": "Cambodia",
+      "iso": "KHM",
+      "year": 2019,
+      "exchangeRate": 4061.14896313364
+    },
+    {
+      "reporter": "Cambodia",
+      "iso": "KHM",
+      "year": 2018,
+      "exchangeRate": 4051.16690028162
+    },
+    {
+      "reporter": "Cambodia",
+      "iso": "KHM",
+      "year": 2017,
+      "exchangeRate": 4050.5799859191
+    },
+    {
+      "reporter": "Cambodia",
+      "iso": "KHM",
+      "year": 2016,
+      "exchangeRate": 4058.69457885305
+    },
+    {
+      "reporter": "Cambodia",
+      "iso": "KHM",
+      "year": 2015,
+      "exchangeRate": 4067.75
+    },
+    {
+      "reporter": "Cambodia",
+      "iso": "KHM",
+      "year": 2014,
+      "exchangeRate": 4037.5
+    },
+    {
+      "reporter": "Cambodia",
+      "iso": "KHM",
+      "year": 2013,
+      "exchangeRate": 4027.25
+    },
+    {
+      "reporter": "Myanmar",
+      "iso": "MMR",
+      "year": 2024,
+      "exchangeRate": null
+    },
+    {
+      "reporter": "Myanmar",
+      "iso": "MMR",
+      "year": 2023,
+      "exchangeRate": null
+    },
+    {
+      "reporter": "Myanmar",
+      "iso": "MMR",
+      "year": 2022,
+      "exchangeRate": null
+    },
+    {
+      "reporter": "Myanmar",
+      "iso": "MMR",
+      "year": 2021,
+      "exchangeRate": null
+    },
+    {
+      "reporter": "Myanmar",
+      "iso": "MMR",
+      "year": 2020,
+      "exchangeRate": 1381.61916666667
+    },
+    {
+      "reporter": "Myanmar",
+      "iso": "MMR",
+      "year": 2019,
+      "exchangeRate": 1518.25511666667
+    },
+    {
+      "reporter": "Myanmar",
+      "iso": "MMR",
+      "year": 2018,
+      "exchangeRate": 1429.80797520107
+    },
+    {
+      "reporter": "Myanmar",
+      "iso": "MMR",
+      "year": 2017,
+      "exchangeRate": 1360.35870704085
+    },
+    {
+      "reporter": "Myanmar",
+      "iso": "MMR",
+      "year": 2016,
+      "exchangeRate": 1234.86951666667
+    },
+    {
+      "reporter": "Myanmar",
+      "iso": "MMR",
+      "year": 2015,
+      "exchangeRate": 1162.61532862554
+    },
+    {
+      "reporter": "Myanmar",
+      "iso": "MMR",
+      "year": 2014,
+      "exchangeRate": 984.345747560046
+    },
+    {
+      "reporter": "Myanmar",
+      "iso": "MMR",
+      "year": 2013,
+      "exchangeRate": 933.570456356879
+    },
+    {
+      "reporter": "Pakistan",
+      "iso": "PAK",
+      "year": 2024,
+      "exchangeRate": 278.580716167563
+    },
+    {
+      "reporter": "Pakistan",
+      "iso": "PAK",
+      "year": 2023,
+      "exchangeRate": 280.356111655149
+    },
+    {
+      "reporter": "Pakistan",
+      "iso": "PAK",
+      "year": 2022,
+      "exchangeRate": 204.867187469982
+    },
+    {
+      "reporter": "Pakistan",
+      "iso": "PAK",
+      "year": 2021,
+      "exchangeRate": 162.906253747418
+    },
+    {
+      "reporter": "Pakistan",
+      "iso": "PAK",
+      "year": 2020,
+      "exchangeRate": 161.838479684718
+    },
+    {
+      "reporter": "Pakistan",
+      "iso": "PAK",
+      "year": 2019,
+      "exchangeRate": 150.036253839864
+    },
+    {
+      "reporter": "Pakistan",
+      "iso": "PAK",
+      "year": 2018,
+      "exchangeRate": 121.824068875756
+    },
+    {
+      "reporter": "Pakistan",
+      "iso": "PAK",
+      "year": 2017,
+      "exchangeRate": 105.455162087938
+    },
+    {
+      "reporter": "Pakistan",
+      "iso": "PAK",
+      "year": 2016,
+      "exchangeRate": 104.769117033301
+    },
+    {
+      "reporter": "Pakistan",
+      "iso": "PAK",
+      "year": 2015,
+      "exchangeRate": 102.769271604675
+    },
+    {
+      "reporter": "Pakistan",
+      "iso": "PAK",
+      "year": 2014,
+      "exchangeRate": 101.100088423521
+    },
+    {
+      "reporter": "Pakistan",
+      "iso": "PAK",
+      "year": 2013,
+      "exchangeRate": 101.628899206349
+    },
+    {
+      "reporter": "Thailand",
+      "iso": "THA",
+      "year": 2024,
+      "exchangeRate": 35.2935380808081
+    },
+    {
+      "reporter": "Thailand",
+      "iso": "THA",
+      "year": 2023,
+      "exchangeRate": 34.8021885808364
+    },
+    {
+      "reporter": "Thailand",
+      "iso": "THA",
+      "year": 2022,
+      "exchangeRate": 35.0613502144776
+    },
+    {
+      "reporter": "Thailand",
+      "iso": "THA",
+      "year": 2021,
+      "exchangeRate": 31.9770934417717
+    },
+    {
+      "reporter": "Thailand",
+      "iso": "THA",
+      "year": 2020,
+      "exchangeRate": 31.2936732130832
+    },
+    {
+      "reporter": "Thailand",
+      "iso": "THA",
+      "year": 2019,
+      "exchangeRate": 31.0476057805499
+    },
+    {
+      "reporter": "Thailand",
+      "iso": "THA",
+      "year": 2018,
+      "exchangeRate": 32.3102257431458
+    },
+    {
+      "reporter": "Thailand",
+      "iso": "THA",
+      "year": 2017,
+      "exchangeRate": 33.9398110566858
+    },
+    {
+      "reporter": "Thailand",
+      "iso": "THA",
+      "year": 2016,
+      "exchangeRate": 35.2963833333333
+    },
+    {
+      "reporter": "Thailand",
+      "iso": "THA",
+      "year": 2015,
+      "exchangeRate": 34.2477166666667
+    },
+    {
+      "reporter": "Thailand",
+      "iso": "THA",
+      "year": 2014,
+      "exchangeRate": 32.4798333333333
+    },
+    {
+      "reporter": "Thailand",
+      "iso": "THA",
+      "year": 2013,
+      "exchangeRate": 30.7259666666667
+    },
+    {
+      "reporter": "USA",
+      "iso": "USA",
+      "year": 2024,
+      "exchangeRate": 1
+    },
+    {
+      "reporter": "USA",
+      "iso": "USA",
+      "year": 2023,
+      "exchangeRate": 1
+    },
+    {
+      "reporter": "USA",
+      "iso": "USA",
+      "year": 2022,
+      "exchangeRate": 1
+    },
+    {
+      "reporter": "USA",
+      "iso": "USA",
+      "year": 2021,
+      "exchangeRate": 1
+    },
+    {
+      "reporter": "USA",
+      "iso": "USA",
+      "year": 2020,
+      "exchangeRate": 1
+    },
+    {
+      "reporter": "USA",
+      "iso": "USA",
+      "year": 2019,
+      "exchangeRate": 1
+    },
+    {
+      "reporter": "USA",
+      "iso": "USA",
+      "year": 2018,
+      "exchangeRate": 1
+    },
+    {
+      "reporter": "USA",
+      "iso": "USA",
+      "year": 2017,
+      "exchangeRate": 1
+    },
+    {
+      "reporter": "USA",
+      "iso": "USA",
+      "year": 2016,
+      "exchangeRate": 1
+    },
+    {
+      "reporter": "USA",
+      "iso": "USA",
+      "year": 2015,
+      "exchangeRate": 1
+    },
+    {
+      "reporter": "USA",
+      "iso": "USA",
+      "year": 2014,
+      "exchangeRate": 1
+    },
+    {
+      "reporter": "USA",
+      "iso": "USA",
+      "year": 2013,
+      "exchangeRate": 1
+    },
+    {
+      "reporter": "Viet Nam",
+      "iso": "VNM",
+      "year": 2024,
+      "exchangeRate": 24164.8858333333
+    },
+    {
+      "reporter": "Viet Nam",
+      "iso": "VNM",
+      "year": 2023,
+      "exchangeRate": 23787.3191666667
+    },
+    {
+      "reporter": "Viet Nam",
+      "iso": "VNM",
+      "year": 2022,
+      "exchangeRate": 23271.2125
+    },
+    {
+      "reporter": "Viet Nam",
+      "iso": "VNM",
+      "year": 2021,
+      "exchangeRate": 23159.7825925926
+    },
+    {
+      "reporter": "Viet Nam",
+      "iso": "VNM",
+      "year": 2020,
+      "exchangeRate": 23208.3683333333
+    },
+    {
+      "reporter": "Viet Nam",
+      "iso": "VNM",
+      "year": 2019,
+      "exchangeRate": 23050.2416666667
+    },
+    {
+      "reporter": "Viet Nam",
+      "iso": "VNM",
+      "year": 2018,
+      "exchangeRate": 22602.05
+    },
+    {
+      "reporter": "Viet Nam",
+      "iso": "VNM",
+      "year": 2017,
+      "exchangeRate": 22370.0866666667
+    },
+    {
+      "reporter": "Viet Nam",
+      "iso": "VNM",
+      "year": 2016,
+      "exchangeRate": 21935.0008333333
+    },
+    {
+      "reporter": "Viet Nam",
+      "iso": "VNM",
+      "year": 2015,
+      "exchangeRate": 21697.5675
+    },
+    {
+      "reporter": "Viet Nam",
+      "iso": "VNM",
+      "year": 2014,
+      "exchangeRate": 21148
+    },
+    {
+      "reporter": "Viet Nam",
+      "iso": "VNM",
+      "year": 2013,
+      "exchangeRate": 20933.4166666667
+    }
+  ],
+  "thailandExchangeRate": [
+    {
+      "year": 2013,
+      "exchangeRate": 30.7259666666667,
+      "unitValue": 0.6684749223247597,
+      "value": 4420370445
+    },
+    {
+      "year": 2014,
+      "exchangeRate": 32.4798333333333,
+      "unitValue": 0.4958177439898518,
+      "value": 5438804124
+    },
+    {
+      "year": 2015,
+      "exchangeRate": 34.2477166666667,
+      "unitValue": 0.47090824240100476,
+      "value": 4612914616.85
+    },
+    {
+      "year": 2016,
+      "exchangeRate": 35.2963833333333,
+      "unitValue": 0.4450646032677958,
+      "value": 4409652838.62
+    },
+    {
+      "year": 2017,
+      "exchangeRate": 33.9398110566858,
+      "unitValue": 0.44427122521097767,
+      "value": 5186570155.48
+    },
+    {
+      "year": 2018,
+      "exchangeRate": 32.3102257431458,
+      "unitValue": 0.5067356455045806,
+      "value": 5619060699.09
+    },
+    {
+      "year": 2019,
+      "exchangeRate": 31.0476057805499,
+      "unitValue": 0.554800599440731,
+      "value": 4207420086.382
+    },
+    {
+      "year": 2020,
+      "exchangeRate": 31.2936732130832,
+      "unitValue": 0.6507467936392621,
+      "value": 3731421413.765
+    },
+    {
+      "year": 2021,
+      "exchangeRate": 31.9770934417717,
+      "unitValue": 0.5500379661213286,
+      "value": 3463413541.541
+    },
+    {
+      "year": 2022,
+      "exchangeRate": 35.0613502144776,
+      "unitValue": 0.515919424247351,
+      "value": 3977861214.506
+    },
+    {
+      "year": 2023,
+      "exchangeRate": 34.8021885808364,
+      "unitValue": 0.5869901340282688,
+      "value": 5147342770.256
+    },
+    {
+      "year": 2024,
+      "exchangeRate": 35.2935380808081,
+      "unitValue": 0.6471072609690565,
+      "value": 6403694423.34
+    }
+  ],
+  "policyEvents": [
+    {
+      "date": "2022-09-08",
+      "year": 2022,
+      "title": "India broken rice export ban",
+      "source": "Global Trade Alert"
+    },
+    {
+      "date": "2023-07-20",
+      "year": 2023,
+      "title": "India non-basmati white rice export ban",
+      "source": "USDA FAS / Global Trade Alert"
+    },
+    {
+      "date": "2024-09-27",
+      "year": 2024,
+      "title": "Non-basmati white rice ban revoked",
+      "source": "Global Trade Alert"
+    }
+  ]
+}
